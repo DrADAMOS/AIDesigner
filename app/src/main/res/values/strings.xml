@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">AI Fashion Designer</string>
+    <string name="upload_fabric">Upload Fabric</string>
+    <string name="choose_garment">Choose Garment Type</string>
+    <string name="generate">Generate Designs</string>
+    <string name="generating">AI is creating your designs…</string>
+    <string name="results">Your Designs</string>
+    <string name="error_no_fabric">Please upload a fabric image first</string>
+    <string name="error_no_garment">Please select a garment type</string>
+    <string name="save_design">Save Design</string>
+    <string name="share_design">Share Design</string>
+    <string name="gallery">My Designs</string>
+    <string name="settings">Settings</string>
+    <string name="api_key_settings">API Keys</string>
+</resources>
